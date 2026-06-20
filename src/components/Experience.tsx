@@ -5,9 +5,9 @@ export default function Experience() {
   const experiences = [
     {
       role: 'React Native Developer',
-      company: 'InnovateTech Labs',
+      company: 'Codegnan IT Solutions PVT LTD',
       duration: 'May 2026 - Present',
-      location: 'Bengaluru, India (Hybrid)',
+      location: 'Vijayawada',
       bullets: [
         'Architecting and developing high-performance mobile applications using React Native and TypeScript.',
         'Implementing offline-first data structures and local databases to guarantee persistent and responsive app states.',
@@ -55,7 +55,7 @@ export default function Experience() {
                       {exp.company}
                     </p>
                   </div>
-                  
+
                   <div className="flex flex-wrap gap-3 text-xs text-zinc-500">
                     <span className="flex items-center gap-1 bg-zinc-900 px-2.5 py-1 rounded-full border border-zinc-800">
                       <Calendar size={12} /> {exp.duration}
