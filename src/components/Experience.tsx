@@ -4,38 +4,15 @@ import { Calendar, MapPin, Star } from 'lucide-react';
 export default function Experience() {
   const experiences = [
     {
-      role: 'Senior Software Engineer (Full Stack & Mobile)',
+      role: 'React Native Developer',
       company: 'InnovateTech Labs',
-      duration: '2024 - Present',
+      duration: 'May 2026 - Present',
       location: 'Bengaluru, India (Hybrid)',
       bullets: [
-        'Architected and led development of high-performance mobile apps utilizing React Native & TypeScript, including localized DB syncing mechanisms.',
-        'Engineered real-time video streaming pipelines using HLS/DASH protocols, AWS MediaServices, and Redis caching for low-latency delivery.',
-        'Pioneered interactive dashboards featuring WebGL-based visualization maps for muscle/health load metrics.',
-        'Mentored junior engineers and integrated rigorous CI/CD automation pipelines, accelerating release cycles by 25%.'
-      ]
-    },
-    {
-      role: 'Full Stack Developer',
-      company: 'Apex Digital Solutions',
-      duration: '2022 - 2024',
-      location: 'Bengaluru, India',
-      bullets: [
-        'Built, optimized, and managed highly scalable RESTful microservices using Node.js, Express, and MongoDB.',
-        'Led migration of monolithic frontend structures into responsive Next.js apps with Tailwind CSS, improving core web vitals by 45%.',
-        'Implemented WebRTC-based real-time communication modules and WebSockets for multiplayer and multi-user sync features.',
-        'Optimized database queries, reducing query processing bottlenecks by 30% via comprehensive indexing.'
-      ]
-    },
-    {
-      role: 'Software Developer Associate',
-      company: 'ByteCraft Technologies',
-      duration: '2020 - 2022',
-      location: 'Hyderabad, India',
-      bullets: [
-        'Developed reusable UI components in React and optimized rendering processes to prevent unnecessary DOM reflows.',
-        'Managed state orchestration architectures utilizing Redux Toolkit and custom React Context API hookups.',
-        'Conducted thorough unit testing using Jest and React Testing Library, maintaining code coverage above 85%.'
+        'Architecting and developing high-performance mobile applications using React Native and TypeScript.',
+        'Implementing offline-first data structures and local databases to guarantee persistent and responsive app states.',
+        'Designing dynamic UI canvases, micro-interactions, and visual data maps for fitness volume tracking.',
+        'Integrating native module interfaces and optimizing memory consumption for smoother cross-platform user experience.'
       ]
     }
   ];
